@@ -1,0 +1,5 @@
+# PPT倒计时悬浮窗运行依赖
+# 原 .deb 内置 Python 3.7 + PyQt5（Qt 5.11.3）；从源码运行需自行安装 PyQt5。
+# 另需系统工具：wmctrl、xdotool、xprop（x11-utils）、xrandr（x11-xserver-utils），
+# Debian/Ubuntu/UOS 可用 apt 安装：sudo apt install wmctrl xdotool x11-utils x11-xserver-utils
+PyQt5>=5.11

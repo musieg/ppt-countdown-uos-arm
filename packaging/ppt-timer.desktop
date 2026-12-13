@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=PPT Timer
+Name[zh_CN]=PPT倒计时
+Comment=Overlay Timer for Presentations
+Exec=/opt/ppt-timer/ppt-timer
+Icon=preferences-system-time
+Terminal=false
+Type=Application
+Categories=Utility;
+StartupNotify=false

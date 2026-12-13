@@ -1,0 +1,23 @@
+# Binary packages — distribute via GitHub Releases, not git
+*.deb
+*.rpm
+*.AppImage
+*.tar.gz
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local config / credentials
+.env
+*.pem
+*.key

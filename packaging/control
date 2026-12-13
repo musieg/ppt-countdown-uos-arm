@@ -1,0 +1,10 @@
+Package: ppt-timer
+Version: 1.0
+Section: utils
+Priority: optional
+Architecture: arm64
+Depends: libc6, libstdc++6, wmctrl, xdotool, x11-utils
+Maintainer: YourName <your@email.com>
+Description: PPT Countdown Timer Overlay
+ A simple countdown timer overlay for PPT presentations.
+ Built with PyQt5.
