@@ -9,9 +9,7 @@ A presentation countdown overlay for UOS / Kylin on ARM64 Linux. The timer
 stays on top of everything — including full-screen slides — so speakers can
 always see how much time is left.
 
-> 📷 截图占位 / Screenshot placeholder: [docs/screenshots/](docs/screenshots/README.md)
-
-<!-- TODO(maintainer): add real screenshots under docs/screenshots/ and replace the line above. The preview on index.html is a CSS mock-up, not a real screenshot. -->
+![计时悬浮窗 / Countdown overlay](docs/screenshot.png)
 
 ---
 
@@ -23,8 +21,8 @@ always see how much time is left.
   **1.0**，arm64）中解包、反编译恢复：原源码文件（`8.py`，Python 3.7 +
   PyQt5，PyInstaller 打包）已遗失，恢复时仅去除了反编译工具的注释头与
   两处反编译伪影，逻辑与原包一致。
-- `.deb` 安装包（约 65 MB，二进制）请从本项目的 **GitHub Releases** 页面
-  下载——由维护者以 Release 附件形式发布；也可以按下方“自行打包 .deb”
+- `.deb` 安装包（约 65 MB，二进制）请从本项目的 [**GitHub Releases**](https://github.com/musieg/ppt-countdown-uos-arm/releases/tag/v1.0) 页面
+  下载（v1.0 Release 附件）；也可以按下方“自行打包 .deb”
   从源码重新构建。
 - 注意：使用手册（`manual.html`）描述的超时中央报警、负数计时、鼠标穿透
   等功能**不在这份 1.0 版恢复源码中**，应为后续版本（介绍页曾标注 v1.1）
@@ -40,7 +38,7 @@ not the .deb package.**
   decompilation artifacts were cleaned up; the logic matches the shipped
   binary.
 - Download the `.deb` package (~65 MB binary) from this project's
-  **GitHub Releases** page, or rebuild it from source (see below).
+  [**GitHub Releases**](https://github.com/musieg/ppt-countdown-uos-arm/releases/tag/v1.0) page (v1.0 release asset), or rebuild it from source (see below).
 - Note: the overtime central alert, negative counting and mouse-transparent
   alert described in the manual are **not in this recovered 1.0 source**;
   they presumably belonged to a later version (the landing page once said
@@ -97,8 +95,8 @@ full user manual (Chinese) and [index.html](index.html) for the landing page.
 
 ## 安装 / Installation
 
-1. 从本项目的 **GitHub Releases** 页面下载 `ppt-countdown-uos.deb`。
-   / Download `ppt-countdown-uos.deb` from the GitHub Releases page.
+1. 从本项目的 [**GitHub Releases**](https://github.com/musieg/ppt-countdown-uos-arm/releases/tag/v1.0) 页面下载 `ppt-countdown-uos.deb`。
+   / Download `ppt-countdown-uos.deb` from the [GitHub Releases](https://github.com/musieg/ppt-countdown-uos-arm/releases/tag/v1.0) page.
 2. **双击安装（推荐）**：在文件管理器中双击 .deb，系统会调用应用商店 /
    软件包管理器完成安装。/ Double-click the .deb in the file manager (recommended).
 3. **命令行安装（可选）** / Or from a terminal:
